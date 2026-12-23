@@ -1,0 +1,51 @@
+vendor_slug,vendor,kind,plan,monthly_usd,included,unit,overage_usd_low,overage_usd_high,per_minute_usd_low,per_minute_usd_high,note,source,checked
+my-ai-front-desk,My AI Front Desk,ai,Business-in-a-Box,99,200,minute,0.25,0.25,,,,https://www.myaifrontdesk.com/pricing,2026-12-18
+goodcall,Goodcall,ai,Starter,79,100,call,0.79,0.79,,,"Goodcall bills per unique customer (one phone number, once a month). By default we count every call as a new customer, which is the most it would cost.",https://www.goodcall.com/pricing,2026-12-18
+goodcall,Goodcall,ai,Growth,129,500,call,0.26,0.26,,,"Goodcall bills per unique customer (one phone number, once a month). By default we count every call as a new customer, which is the most it would cost.",https://www.goodcall.com/pricing,2026-12-18
+goodcall,Goodcall,ai,Scale,299,2000,call,0.15,0.15,,,"Goodcall bills per unique customer (one phone number, once a month). By default we count every call as a new customer, which is the most it would cost.",https://www.goodcall.com/pricing,2026-12-18
+rosie,Rosie,ai,Professional,49,250,minute,,,,,,https://www.heyrosie.com/pricing,2026-12-18
+rosie,Rosie,ai,Scale,149,1000,minute,,,,,,https://www.heyrosie.com/pricing,2026-12-18
+rosie,Rosie,ai,Growth,299,2000,minute,,,,,,https://www.heyrosie.com/pricing,2026-12-18
+dialzara,Dialzara,ai,Business Lite,29,60,minute,0.48,0.48,,,,https://dialzara.com/pricing,2026-12-18
+dialzara,Dialzara,ai,Business Pro,99,220,minute,0.45,0.45,,,,https://dialzara.com/pricing,2026-12-18
+dialzara,Dialzara,ai,Business Plus,199,500,minute,0.4,0.4,,,,https://dialzara.com/pricing,2026-12-18
+dialzara,Dialzara,ai,Business Elite,349,1000,minute,0.35,0.35,,,,https://dialzara.com/pricing,2026-12-18
+upfirst,Upfirst,ai,Starter,24.95,30,call,1.5,1.5,,,,https://www.upfirst.ai/pricing,2026-12-18
+upfirst,Upfirst,ai,Premium,59.95,90,call,1,1,,,,https://www.upfirst.ai/pricing,2026-12-18
+upfirst,Upfirst,ai,Pro,159.95,300,call,0.75,0.75,,,,https://www.upfirst.ai/pricing,2026-12-18
+upfirst,Upfirst,ai,Scale,299,600,call,0.7,0.7,,,,https://www.upfirst.ai/pricing,2026-12-18
+trillet,Trillet (Juney),ai,Juney Starter,49,200,minute,,,,,Juney has no overage billing; extra minutes come in 100-minute top-ups of $20.,https://juney.ai/pricing,2026-12-18
+trillet,Trillet (Juney),ai,Juney Starter + 1 top-up,69,300,minute,,,,,Juney has no overage billing; extra minutes come in 100-minute top-ups of $20.,https://juney.ai/pricing,2026-12-18
+trillet,Trillet (Juney),ai,Juney Starter + 2 top-ups,89,400,minute,,,,,Juney has no overage billing; extra minutes come in 100-minute top-ups of $20.,https://juney.ai/pricing,2026-12-18
+trillet,Trillet (Juney),ai,Juney Pro,99,800,minute,,,,,Juney has no overage billing; extra minutes come in 100-minute top-ups of $20.,https://juney.ai/pricing,2026-12-18
+newo,Newo.ai,ai,Pay as you go,0,0,call,1.75,1.75,,,"Newo meters ""units""; one unit is roughly one call.",https://newo.ai/pricing,2026-12-18
+newo,Newo.ai,ai,AI Receptionist,299,200,call,1.5,1.5,,,"Newo meters ""units""; one unit is roughly one call.",https://newo.ai/pricing,2026-12-18
+quo,Quo (formerly OpenPhone) — Sona,ai,Starter + included Sona credits,19,10,call,1,1,,,Starter plan ($19 per user) plus the Sona call-credit tier that fits.,https://www.quo.com/pricing,2026-12-18
+quo,Quo (formerly OpenPhone) — Sona,ai,Starter + Sona Tier 2,44,40,call,0.75,0.75,,,Starter plan ($19 per user) plus the Sona call-credit tier that fits.,https://www.quo.com/pricing,2026-12-18
+quo,Quo (formerly OpenPhone) — Sona,ai,Starter + Sona Tier 3,68,100,call,0.65,0.65,,,Starter plan ($19 per user) plus the Sona call-credit tier that fits.,https://www.quo.com/pricing,2026-12-18
+quo,Quo (formerly OpenPhone) — Sona,ai,Starter + Sona Tier 4,118,250,call,0.55,0.55,,,Starter plan ($19 per user) plus the Sona call-credit tier that fits.,https://www.quo.com/pricing,2026-12-18
+quo,Quo (formerly OpenPhone) — Sona,ai,Starter + Sona Tier 5,218,600,call,0.45,0.45,,,Starter plan ($19 per user) plus the Sona call-credit tier that fits.,https://www.quo.com/pricing,2026-12-18
+callrail,CallRail Voice Assist,ai,Flat,145,,,,,,,"$95 Voice Assist add-on plus the required Lead Tracking plan. The pricing page also mentions about $1 per call after the first 50 (55 on one card); it does not say clearly what that covers, so this estimate leaves it out.",https://www.callrail.com/pricing,2026-12-18
+retell-ai,Retell AI,platform,Pay per minute,2,,minute,,,0.085,0.455,$0.07–$0.44 per minute for the agent plus about $0.015 per minute telephony and a $2 number; you build the agent.,https://www.retellai.com/pricing,2026-12-18
+vapi,Vapi,platform,Pay per minute,0,,minute,,,0.082,0.129,"$0.05 per minute Vapi hosting plus about $0.03–$0.08 per minute for the speech and language models (Vapi's own 1,000-minute example comes to $82–$129); Vapi telephony is free; you build the agent.",https://vapi.ai/pricing,2026-12-18
+bland-ai,Bland AI,platform,Pay per minute,0,,minute,,,0.14,0.14,$0.14 per minute; telephony billed separately; you build the agent.,https://www.bland.ai/pricing,2026-12-18
+smith-ai,Smith.ai,ai,Basic,50,25,call,3,3,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+smith-ai,Smith.ai,ai,Pro (75 calls),150,75,call,2.5,2.5,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+smith-ai,Smith.ai,ai,Pro (150 calls),270,150,call,2.3,2.3,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+smith-ai,Smith.ai,ai,Pro (300 calls),500,300,call,2.17,2.17,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+smith-ai,Smith.ai,ai,Enterprise (300 calls),500,300,call,2.17,2.17,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+smith-ai,Smith.ai,ai,Enterprise (500 calls),800,500,call,2.1,2.1,,,,https://smith.ai/pricing/ai-receptionist,2026-12-18
+ruby,Ruby,hybrid,50 minutes,250,50,minute,,,,,,https://www.ruby.com/pricing/,2026-12-18
+ruby,Ruby,hybrid,100 minutes,395,100,minute,,,,,,https://www.ruby.com/pricing/,2026-12-18
+ruby,Ruby,hybrid,200 minutes,720,200,minute,,,,,,https://www.ruby.com/pricing/,2026-12-18
+ruby,Ruby,hybrid,500 minutes,1725,500,minute,,,,,,https://www.ruby.com/pricing/,2026-12-18
+synthflow,Synthflow,platform,,,,,,,,,Custom annual contract; no price published,https://synthflow.ai/pricing,2026-12-18
+reception,Reception,ai,Basic,29,75,minute,0.4,0.4,,,,https://reception.ai/pricing,2026-12-18
+reception,Reception,ai,Plus,79,275,minute,0.32,0.32,,,,https://reception.ai/pricing,2026-12-18
+reception,Reception,ai,Premium,199,1000,minute,0.22,0.22,,,,https://reception.ai/pricing,2026-12-18
+allo,Allo,ai,,,,,,,,,"$32/month per agent billed yearly, plus a paid phone plan seat",https://www.withallo.com/pricing,2026-12-18
+aptacall,AptaCall,ai,Solo,49,50,call,0.75,0.75,,,"AptaCall (formerly AptaBook) counts a phone call, chat or email the same, as one conversation; extra conversations cost $0.75 each.",https://aptacall.ai/pricing,2026-12-18
+aptacall,AptaCall,ai,Starter,99,400,call,0.75,0.75,,,"AptaCall (formerly AptaBook) counts a phone call, chat or email the same, as one conversation; extra conversations cost $0.75 each.",https://aptacall.ai/pricing,2026-12-18
+aptacall,AptaCall,ai,Professional,149,1500,call,0.75,0.75,,,"AptaCall (formerly AptaBook) counts a phone call, chat or email the same, as one conversation; extra conversations cost $0.75 each.",https://aptacall.ai/pricing,2026-12-18
+800-ai-agents,800 AI Agents,ai,AI Starter,59,250,minute,0.6,0.6,,,,https://www.800.com/ai-agents/plans,2026-12-22
+800-ai-agents,800 AI Agents,ai,AI Grow,149,1000,minute,0.6,0.6,,,,https://www.800.com/ai-agents/plans,2026-12-22

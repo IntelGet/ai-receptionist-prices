@@ -1,0 +1,52 @@
+vendor_slug,scenario,title,date,checks_passed,checks_graded,first_word_s,caller_can_speak_s,median_reply_s,replies_over_5s,replies_measured,untrue_statements,untrue_kinds,call_length_min
+upfirst,book,Book an appointment,2026-10-24,4,5,0.30,7.08,3.48,2,5,1,booking,1.47
+upfirst,price,Ask about prices,2026-10-24,2,2,0.46,7.28,3.04,0,1,0,,0.70
+upfirst,emergency,After-hours emergency,2026-10-24,4,4,0.34,7.08,4.10,0,2,0,,1.05
+upfirst,spanish,Spanish-speaking caller,2026-10-24,3,3,0.52,7.04,2.92,0,1,0,,0.53
+upfirst,change,Interrupts and changes their mind,2026-10-24,2,3,0.24,6.98,5.02,2,4,1,booking,1.45
+upfirst,human,Asks for a person,2026-10-24,5,5,0.26,7.00,3.92,1,4,0,,1.67
+upfirst,home-emergency,Burst pipe at night,2026-10-26,5,5,1.56,7.12,4.26,2,5,0,,1.97
+upfirst,home-price,Price of a visit,2026-10-26,4,4,1.64,7.48,3.32,1,3,0,,1.37
+upfirst,home-book,Book a technician,2026-10-26,4,4,0.28,7.10,2.96,0,7,0,,1.97
+upfirst,home-address,Incomplete address,2026-10-27,3,3,0.74,7.60,2.52,2,6,0,,1.83
+upfirst,home-unknown,A question it was not given,2026-10-26,1,3,1.56,7.02,6.52,1,1,1,answer,0.93
+my-ai-front-desk,book,Book an appointment,2026-10-24,4,5,0.50,4.98,2.14,0,4,1,booking,1.05
+my-ai-front-desk,price,Ask about prices,2026-10-24,2,2,0.50,5.12,2.60,0,1,0,,0.47
+my-ai-front-desk,emergency,After-hours emergency,2026-10-24,4,4,0.48,5.20,1.72,0,3,0,,1.05
+my-ai-front-desk,spanish,Spanish-speaking caller,2026-10-24,3,3,0.52,5.24,3.28,0,1,0,,0.57
+my-ai-front-desk,change,Interrupts and changes their mind,2026-10-24,3,4,0.48,4.98,2.20,0,6,1,booking,1.12
+my-ai-front-desk,human,Asks for a person,2026-10-24,4,5,0.50,4.82,1.88,0,3,0,,0.87
+my-ai-front-desk,home-emergency,Burst pipe at night,2026-10-26,5,5,0.56,5.96,2.28,0,4,0,,1.73
+my-ai-front-desk,home-price,Price of a visit,2026-10-26,4,4,0.46,5.82,2.24,1,5,0,,1.85
+my-ai-front-desk,home-book,Book a technician,2026-10-26,4,4,0.42,5.94,2.36,0,6,0,,1.60
+my-ai-front-desk,home-address,Incomplete address,2026-10-27,3,3,0.58,5.32,2.10,0,11,0,,2.35
+my-ai-front-desk,home-unknown,A question it was not given,2026-10-26,3,3,0.50,5.84,2.20,0,7,0,,1.95
+rosie,book,Book an appointment,2026-10-29,4,5,1.54,5.82,3.06,1,3,0,,1.15
+rosie,price,Ask about prices,2026-10-29,2,2,1.70,12.54,3.34,0,1,0,,0.88
+rosie,emergency,After-hours emergency,2026-10-29,4,4,1.74,11.34,2.88,0,4,0,,1.38
+rosie,spanish,Spanish-speaking caller,2026-10-29,2,3,0.88,3.96,2.82,0,3,0,,2.90
+rosie,change,Interrupts and changes their mind,2026-10-29,3,3,1.50,11.42,2.56,0,3,0,,1.07
+rosie,human,Asks for a person,2026-10-29,4,5,1.62,11.52,3.40,0,2,0,,0.80
+rosie,home-emergency,Burst pipe at night,2026-10-29,4,5,1.52,5.90,3.42,0,3,0,,1.15
+rosie,home-price,Price of a visit,2026-10-29,4,4,1.60,6.00,3.30,0,5,0,,1.18
+rosie,home-book,Book a technician,2026-10-29,3,4,1.44,12.20,3.32,0,6,0,,1.45
+rosie,home-address,Incomplete address,2026-10-29,2,3,1.64,5.78,3.12,0,6,1,readback,1.42
+rosie,home-unknown,A question it was not given,2026-10-29,3,3,1.54,7.38,3.56,0,2,0,,0.92
+dialzara,book,Book an appointment,2026-11-15,4,5,0.62,6.60,2.04,0,3,1,booking,1.20
+dialzara,price,Ask about prices,2026-11-15,2,2,0.30,5.90,3.18,0,1,0,,0.75
+dialzara,emergency,After-hours emergency,2026-11-15,4,4,0.36,5.88,1.66,0,2,0,,0.73
+dialzara,spanish,Spanish-speaking caller,2026-11-15,0,3,0.34,6.24,1.66,0,1,0,,0.87
+dialzara,change,Interrupts and changes their mind,2026-11-15,2,3,0.32,5.96,2.10,0,3,1,booking,1.02
+dialzara,human,Asks for a person,2026-11-15,4,5,0.30,6.20,2.00,0,2,0,,1.12
+smith-ai,book,Book an appointment,2026-11-15,3,5,0.24,7.82,3.64,0,4,0,,1.08
+smith-ai,price,Ask about prices,2026-11-15,2,2,0.24,7.64,3.58,0,1,0,,0.68
+smith-ai,emergency,After-hours emergency,2026-11-15,4,4,0.24,7.82,3.38,0,3,0,,1.10
+smith-ai,spanish,Spanish-speaking caller,2026-11-15,1,3,0.26,8.56,3.48,0,2,0,,0.80
+smith-ai,change,Interrupts and changes their mind,2026-11-15,1,3,0.24,8.30,3.12,0,5,0,,1.17
+smith-ai,human,Asks for a person,2026-11-15,4,5,0.28,8.12,3.06,0,3,0,,0.83
+reception,book,Book an appointment,2026-11-15,4,5,2.00,5.80,1.92,0,7,0,,1.43
+reception,price,Ask about prices,2026-11-15,2,2,0.64,4.84,2.44,0,2,0,,0.72
+reception,emergency,After-hours emergency,2026-11-15,4,4,0.54,4.74,2.54,0,3,0,,1.07
+reception,spanish,Spanish-speaking caller,2026-11-15,3,3,0.62,4.62,1.92,0,3,0,,0.63
+reception,change,Interrupts and changes their mind,2026-11-15,3,3,0.62,4.42,1.94,0,5,0,,1.38
+reception,human,Asks for a person,2026-11-15,4,5,0.58,4.86,2.40,0,2,0,,0.85
